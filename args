@@ -1,1 +1,1 @@
-python main.py --package my-package --repository https://example.com/repo --mode test --output_ascii
+python main.py --package my-package --repository https://github.com/RIGBY373/config.git --mode test --output_ascii
